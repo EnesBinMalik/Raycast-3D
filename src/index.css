@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #070b11;
+    color: #e2e8f0;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    touch-action: none;
+    overscroll-behavior: none;
+  }
+
+  .font-mono-tabular {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Crisp hardware-friendly viewport canvas rendering */
+.raycast-canvas {
+  image-rendering: auto;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Subtle CRT / tactical glass sheen without muddying the 3D scene */
+.glass-panel {
+  background: rgba(9, 14, 22, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+}
+
+.glass-hud {
+  background: rgba(7, 11, 17, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.touch-btn {
+  background: rgba(15, 23, 36, 0.62);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  color: #e2e8f0;
+  transition: transform 90ms ease, background-color 90ms ease, border-color 90ms ease;
+}
+
+.touch-btn:active,
+.touch-btn[data-active="true"] {
+  transform: scale(0.94);
+  background: rgba(34, 211, 238, 0.22);
+  border-color: rgba(34, 211, 238, 0.65);
+}
