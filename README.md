@@ -41,7 +41,7 @@ Other scripts:
 
 ## Deployment
 
-The included GitHub Actions workflow (`.github/workflows/deploy.yml`) installs dependencies, builds the project and publishes the `dist` folder as a GitHub Pages site.
+The production build (`dist`) is committed to the repository, and GitHub Pages serves the site from the default branch.
 
 ---
 
